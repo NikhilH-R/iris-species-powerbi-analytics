@@ -86,6 +86,32 @@ Iris Species Data
 
 Dashboard screenshots will be added to this repository.
 
+### 1. Geospatial and Location Analysis
+
+![Location Analysis](screenshots/PowerBI_Task1_Location%281%29.png)
+
+---
+
+### 2. Temporal Analysis
+
+![Temporal Analysis](screenshots/LinkedIn_PowerBI_Task2_Time%281%29.png)
+
+---
+
+### 3. Multidimensional Analysis
+
+![Multidimensional Analysis](screenshots/PowerBI_Task3_Multidimensional%281%29.png)
+
+---
+
+## Power BI Project File
+
+[Download the Power BI Project (.pbix)](Iris_Species_Analytics.pbix)
+
+Open the downloaded file using Microsoft Power BI Desktop to explore the interactive dashboards.
+
+
+
 ## Project Applications
 
 - Biological data exploration
